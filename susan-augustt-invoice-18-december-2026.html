@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Susan Augustt — Event invoice</title>
+  <style>
+    body {
+      font: 14px/1.6 Arial, sans-serif;
+      color: #24342d;
+      margin: 0;
+      padding: 40px;
+      background: #f7f5ef;
+    }
+    .sheet {
+      background: #fff;
+      max-width: 760px;
+      margin: auto;
+      padding: 54px;
+      box-shadow: 0 10px 35px #14211e12;
+    }
+    .brand {
+      color: #19392f;
+      font: 28px Georgia, serif;
+    }
+    .sub {
+      color: #997646;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #e7e5dd;
+      padding-bottom: 24px;
+    }
+    .title {
+      font: 32px Georgia, serif;
+      margin: 35px 0 6px;
+    }
+    .meta {
+      color: #78827d;
+      font-size: 12px;
+    }
+    .facts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 25px 0;
+    }
+    .fact {
+      background: #f8f7f2;
+      padding: 13px;
+      border-radius: 6px;
+    }
+    .label {
+      color: #858d84;
+      font-size: 9px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .value {
+      margin-top: 5px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 22px;
+    }
+    th,
+    td {
+      border-bottom: 1px solid #e8e6de;
+      padding: 13px 10px;
+      text-align: left;
+    }
+    th {
+      color: #78827d;
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+    td:last-child,
+    th:last-child {
+      text-align: right;
+    }
+    .totals {
+      margin: 18px 0 0 auto;
+      max-width: 280px;
+    }
+    .totalrow {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+    }
+    .grand {
+      border-top: 1px solid #dcd9d0;
+      font-weight: bold;
+      font-size: 17px;
+      margin-top: 8px;
+      padding-top: 13px;
+    }
+    .deposit {
+      background: #edf3ec;
+      border-radius: 6px;
+      margin-top: 14px;
+      padding: 12px;
+    }
+    .foot {
+      border-top: 1px solid #e8e6de;
+      color: #7f887f;
+      font-size: 10px;
+      margin-top: 38px;
+      padding-top: 15px;
+    }
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .sheet {
+        box-shadow: none;
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header class="top">
+      <div>
+        <div class="brand">Susan Augustt</div>
+        <div class="sub">Live music · Accra, Ghana</div>
+      </div>
+      <div style="text-align:right">
+        <div class="sub">Prepared for</div>
+        <div>The Loom, Accra</div>
+      </div>
+    </header>
+
+    <h1 class="title">Event invoice</h1>
+    <div class="meta">Proposal estimate · All amounts in GHC · Prepared 27/11/2026</div>
+
+    <div class="facts">
+      <div class="fact">
+        <div class="label">Event date</div>
+        <div class="value">18 December 2026</div>
+      </div>
+      <div class="fact">
+        <div class="label">Venue</div>
+        <div class="value">The Loom, Accra</div>
+      </div>
+      <div class="fact">
+        <div class="label">Performance</div>
+        <div class="value">The Quartet (4-piece)</div>
+      </div>
+      <div class="fact">
+        <div class="label">Schedule</div>
+        <div class="value">7:30pm to 10:00pm</div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Musician fees — 4 performers</td>
+          <td>GHC 3,400</td>
+        </tr>
+        <tr>
+          <td>Rehearsal — 2 hours per musician</td>
+          <td>GHC 1,200</td>
+        </tr>
+        <tr>
+          <td>Sound — PA, microphones &amp; engineer allowance</td>
+          <td>GHC 3,000</td>
+        </tr>
+        <tr>
+          <td>Setup — load-in, stage setup &amp; pack-down</td>
+          <td>GHC 950</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="totals">
+      <div class="totalrow">
+        <span>Subtotal</span>
+        <span>GHC 8,550</span>
+      </div>
+      <div class="totalrow grand">
+        <span>Total</span>
+        <span>GHC 8,550</span>
+      </div>
+      <div class="deposit">
+        <div class="totalrow">
+          <strong>Deposit due (50%)</strong>
+          <strong>GHC 4,275</strong>
+        </div>
+        <div class="totalrow">
+          <span>Balance</span>
+          <span>GHC 4,275</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot">
+      This proposal uses sample planning rates and team-entered adjustments.
+      Confirm final scope, payment terms, tax treatment and event details with
+      the booking team before issuing as a final invoice.
+    </div>
+  </main>
+</body>
+</html>
